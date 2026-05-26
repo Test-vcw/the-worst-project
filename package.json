@@ -1,0 +1,19 @@
+{
+  "name": "the-worst-project",
+  "version": "1.0.0",
+  "description": "Frontend testing with Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  },
+  "keywords": ["cypress", "testing", "e2e", "component"],
+  "author": "",
+  "license": "MIT"
+}
