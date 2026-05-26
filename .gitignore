@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+screenshots/
+videos/
+traces/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+build/
+dist/
+
+# Coverage
+coverage/
+
+# Storage state
+storageState.json
+
+# Temporary files
+tmp/
+temp/
