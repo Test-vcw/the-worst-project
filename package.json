@@ -1,0 +1,18 @@
+{
+  "name": "the-worst-project",
+  "version": "1.0.0",
+  "description": "Frontend testing with Selenium WebDriver",
+  "scripts": {
+    "test": "node tests/selenium-test.js",
+    "test:chrome": "node tests/selenium-test.js --browser=chrome",
+    "test:firefox": "node tests/selenium-test.js --browser=firefox"
+  },
+  "devDependencies": {
+    "selenium-webdriver": "^4.15.0",
+    "chromedriver": "^114.0.0",
+    "geckodriver": "^4.3.0"
+  },
+  "keywords": ["selenium", "webdriver", "testing", "e2e"],
+  "author": "",
+  "license": "MIT"
+}
